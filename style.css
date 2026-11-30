@@ -58,8 +58,7 @@ figcaption, .section-title p { color: var(--muted); font-size: .875rem; margin-t
 .about-body p + p { margin-top: .9rem; }
 .about-video { display: grid; gap: .55rem; }
 .about-video h3 { margin: 0; color: var(--ink); font: 600 1.1rem/1.5 var(--sans); }
-.video-placeholder { display: grid; width: 100%; aspect-ratio: 16/9; place-items: center; border: 1px dashed #91a89b; background: #e6eee8; color: var(--olive); font-family: var(--serif); font-size: 1rem; }
-.video-caption { color: var(--muted); font-size: .875rem; }
+.intro-video { display: block; width: 100%; height: auto; background: #17211e; }
 .story { background: #f0ede3; }
 .story-inner { padding-block: 3.5rem; }
 .story-heading { max-width: 54rem; margin: 0 auto 2.4rem; }
