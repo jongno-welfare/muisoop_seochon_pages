@@ -33,7 +33,7 @@
       <div class="menu-section-heading">
         <p class="section-eyebrow">AAC MENU</p>
         <h2 id="aac-title">AAC 메뉴 고르기</h2>
-        <p>메뉴를 하나 이상 선택한 뒤, 위에 나타나는 목록을 직원에게 보여주세요. 아메리카노 사진을 먼저 적용했고, 다른 메뉴도 사진이 준비되면 같은 방식으로 바꿀 수 있습니다.</p>
+        <p>메뉴 사진을 눌러 담고, 따뜻한 음료는 HOT 또는 ICE를 선택해 주세요. 고른 메뉴와 온도는 위 목록에 표시됩니다.</p>
       </div>
       <nav class="menu-category-links" aria-label="메뉴 종류 바로가기">
         <a href="#signature">시그니처</a><a href="#coffee">커피</a><a href="#latte">라떼</a><a href="#ade">에이드</a><a href="#tea">차</a>
@@ -48,48 +48,23 @@
       </div>
       <div class="aac-category" id="signature">
         <h3>시그니처</h3>
-        <div class="aac-items">
-          <button class="aac-item" type="button" aria-pressed="false" data-menu="무이숲 라떼"><span class="aac-name">무이숲 라떼</span><span class="aac-price">6,000원</span><span class="aac-option">차갑게만 가능</span></button>
-          <button class="aac-item" type="button" aria-pressed="false" data-menu="방울토마토 주스"><span class="aac-name">방울토마토 주스</span><span class="aac-price">6,000원</span></button>
-        </div>
+        <div class="aac-items" data-category="signature"></div>
       </div>
       <div class="aac-category" id="coffee">
         <h3>커피</h3>
-        <div class="aac-items">
-          <button class="aac-item aac-item-with-photo" type="button" aria-pressed="false" data-menu="아메리카노"><img class="aac-photo" src="images/americano.jpg" width="1600" height="2400" alt="" loading="lazy"><span class="aac-name">아메리카노</span><span class="aac-price">3,500원</span><span class="aac-option">따뜻하게 / 차갑게</span></button>
-          <button class="aac-item" type="button" aria-pressed="false" data-menu="카페라떼"><span class="aac-name">카페라떼</span><span class="aac-price">4,000원</span><span class="aac-option">따뜻하게 / 차갑게</span></button>
-          <button class="aac-item" type="button" aria-pressed="false" data-menu="카푸치노"><span class="aac-name">카푸치노</span><span class="aac-price">4,000원</span><span class="aac-option">따뜻하게 / 차갑게</span></button>
-          <button class="aac-item" type="button" aria-pressed="false" data-menu="바닐라 라떼"><span class="aac-name">바닐라 라떼</span><span class="aac-price">4,500원</span><span class="aac-option">따뜻하게 / 차갑게</span></button>
-        </div>
+        <div class="aac-items" data-category="coffee"></div>
       </div>
       <div class="aac-category" id="latte">
         <h3>라떼</h3>
-        <div class="aac-items">
-          <button class="aac-item" type="button" aria-pressed="false" data-menu="초코 라떼"><span class="aac-name">초코 라떼</span><span class="aac-price">4,500원</span></button>
-          <button class="aac-item" type="button" aria-pressed="false" data-menu="말차 라떼"><span class="aac-name">말차 라떼</span><span class="aac-price">4,500원</span></button>
-          <button class="aac-item" type="button" aria-pressed="false" data-menu="오곡 라떼"><span class="aac-name">오곡 라떼</span><span class="aac-price">4,500원</span></button>
-          <button class="aac-item" type="button" aria-pressed="false" data-menu="홍차 라떼"><span class="aac-name">홍차 라떼</span><span class="aac-price">4,500원</span></button>
-          <button class="aac-item" type="button" aria-pressed="false" data-menu="딸기 라떼"><span class="aac-name">딸기 라떼</span><span class="aac-price">4,500원</span></button>
-        </div>
+        <div class="aac-items" data-category="latte"></div>
       </div>
       <div class="aac-category" id="ade">
         <h3>에이드</h3>
-        <div class="aac-items">
-          <button class="aac-item" type="button" aria-pressed="false" data-menu="자몽 에이드"><span class="aac-name">자몽 에이드</span><span class="aac-price">4,500원</span></button>
-          <button class="aac-item" type="button" aria-pressed="false" data-menu="오미자 에이드"><span class="aac-name">오미자 에이드</span><span class="aac-price">4,500원</span></button>
-          <button class="aac-item" type="button" aria-pressed="false" data-menu="레몬 에이드"><span class="aac-name">레몬 에이드</span><span class="aac-price">4,500원</span></button>
-          <button class="aac-item" type="button" aria-pressed="false" data-menu="유자 에이드"><span class="aac-name">유자 에이드</span><span class="aac-price">4,500원</span></button>
-        </div>
+        <div class="aac-items" data-category="ade"></div>
       </div>
       <div class="aac-category" id="tea">
         <h3>차</h3>
-        <div class="aac-items">
-          <button class="aac-item" type="button" aria-pressed="false" data-menu="허브티"><span class="aac-name">허브티</span><span class="aac-price">4,000원</span><span class="aac-option">페퍼민트 · 캐모마일 · 루이보스 · 히비스커스</span></button>
-          <button class="aac-item" type="button" aria-pressed="false" data-menu="복숭아 아이스티"><span class="aac-name">복숭아 아이스티</span><span class="aac-price">3,500원</span></button>
-          <button class="aac-item" type="button" aria-pressed="false" data-menu="과일차"><span class="aac-name">과일차</span><span class="aac-price">4,500원</span><span class="aac-option">레몬 · 자몽 · 유자</span></button>
-          <button class="aac-item" type="button" aria-pressed="false" data-menu="오미자차"><span class="aac-name">오미자차</span><span class="aac-price">4,500원</span></button>
-          <button class="aac-item" type="button" aria-pressed="false" data-menu="쌍화차"><span class="aac-name">쌍화차</span><span class="aac-price">4,500원</span></button>
-        </div>
+        <div class="aac-items" data-category="tea"></div>
       </div>
       <p class="menu-extras"><strong>추가 안내</strong> 샷 추가 +500원 · 디카페인 +500원 · 종로구 주민·직장인 할인 -500원</p>
     </div>
@@ -115,11 +90,11 @@
         <p>화면 읽기 프로그램으로 메뉴 이름과 가격을 확인할 수 있어요.</p>
       </div>
       <div class="text-menu-grid" id="text-menu-grid">
-        <div><div class="text-menu-category" id="text-signature">시그니처</div><div class="text-menu-items"><div>무이숲 라떼 · 6,000원 · 차갑게만 가능</div><div>방울토마토 주스 · 6,000원</div></div></div>
-        <div><div class="text-menu-category" id="text-coffee">커피</div><div class="text-menu-items"><div>아메리카노 · 3,500원</div><div>카페라떼 · 4,000원</div><div>카푸치노 · 4,000원</div><div>바닐라 라떼 · 4,500원</div></div></div>
-        <div><div class="text-menu-category" id="text-latte">라떼</div><div class="text-menu-items"><div>초코 라떼 · 4,500원</div><div>말차 라떼 · 4,500원</div><div>오곡 라떼 · 4,500원</div><div>홍차 라떼 · 4,500원</div><div>딸기 라떼 · 4,500원</div></div></div>
+        <div><div class="text-menu-category" id="text-signature">시그니처</div><div class="text-menu-items"><div>무이숲 라떼 · 6,000원 · ICE</div><div>방울토마토 주스 · 6,000원 · ICE</div></div></div>
+        <div><div class="text-menu-category" id="text-coffee">커피</div><div class="text-menu-items"><div>아메리카노 · 3,500원 · HOT / ICE</div><div>카페라떼 · 4,000원 · HOT / ICE</div><div>카푸치노 · 4,000원 · HOT / ICE</div><div>바닐라 라떼 · 4,500원 · HOT / ICE</div></div></div>
+        <div><div class="text-menu-category" id="text-latte">라떼</div><div class="text-menu-items"><div>초코라떼 · 4,500원 · HOT / ICE</div><div>말차라떼 · 4,500원 · HOT / ICE</div><div>오곡라떼 · 4,500원 · HOT / ICE</div><div>홍차라떼 · 4,500원 · HOT / ICE</div><div>딸기라떼 · 4,500원 · ICE</div></div></div>
         <div><div class="text-menu-category" id="text-ade">에이드</div><div class="text-menu-items"><div>자몽 에이드 · 4,500원</div><div>오미자 에이드 · 4,500원</div><div>레몬 에이드 · 4,500원</div><div>유자 에이드 · 4,500원</div></div></div>
-        <div><div class="text-menu-category" id="text-tea">차</div><div class="text-menu-items"><div>허브티 · 4,000원 · 페퍼민트, 캐모마일, 루이보스, 히비스커스</div><div>복숭아 아이스티 · 3,500원</div><div>과일차 · 4,500원 · 레몬, 자몽, 유자</div><div>오미자차 · 4,500원</div><div>쌍화차 · 4,500원</div></div></div>
+        <div><div class="text-menu-category" id="text-tea">차</div><div class="text-menu-items"><div>페퍼민트 · 4,000원 · HOT / ICE</div><div>캐모마일 · 4,000원 · HOT / ICE</div><div>루이보스 · 4,000원 · HOT / ICE</div><div>히비스커스 · 4,000원 · HOT / ICE</div><div>복숭아 아이스티 · 3,500원 · ICE</div><div>레몬차 · 4,500원 · HOT / ICE</div><div>자몽차 · 4,500원 · HOT / ICE</div><div>유자차 · 4,500원 · HOT / ICE</div><div>오미자차 · 4,500원 · HOT / ICE</div><div>쌍화차 · 4,500원 · HOT / ICE</div></div></div>
         <div><div class="text-menu-category" id="text-extras">추가 안내</div><div class="text-menu-items"><div>샷 추가 · 500원 추가</div><div>디카페인 · 500원 추가</div><div>종로구 주민·직장인 할인 · 500원 할인</div></div></div>
       </div>
     </div>
@@ -132,7 +107,108 @@
       }, { once: true });
     }
 
-    const menuButtons = [...document.querySelectorAll('.aac-item')];
+    const menuData = {
+      signature: [
+        { name: '무이숲 라떼', price: '6,000원', ice: 'signature-latte.png' },
+        { name: '방울토마토 주스', price: '6,000원', ice: 'tomato-juice.png' }
+      ],
+      coffee: [
+        { name: '아메리카노', price: '3,500원', ice: 'americano-ice.JPG', hot: 'americano-hot.png', initial: 'ice' },
+        { name: '카푸치노', price: '4,000원', ice: 'cappuccino-hot.png', hot: 'cappuccino-hot.png', initial: 'hot' },
+        { name: '카페라떼', price: '4,000원', ice: 'cafe-latte-ice.png', hot: 'cafe-latte-hot.jpg', initial: 'ice' },
+        { name: '바닐라 라떼', price: '4,500원', ice: 'vanilla-latte-ice.png', hot: 'vanilla-latte-hot.png', initial: 'ice' }
+      ],
+      latte: [
+        { name: '초코라떼', price: '4,500원', ice: 'choco-latte-ice.jpg', hot: 'choco-latte-hot.jpg', initial: 'ice' },
+        { name: '말차라떼', price: '4,500원', ice: 'matcha-latte-ice.png', hot: 'matcha-latte-hot.jpg', initial: 'ice' },
+        { name: '오곡라떼', price: '4,500원', ice: 'ogok-latte-ice.jpg', hot: 'ogok-latte-hot.jpg', initial: 'ice' },
+        { name: '홍차라떼', price: '4,500원', ice: 'blacktea-latte-ice.jpg', hot: 'blacktea-latte-hot.jpg', initial: 'ice' },
+        { name: '딸기라떼', price: '4,500원', ice: 'strawberry-latte.png' }
+      ],
+      ade: [
+        { name: '자몽 에이드', price: '4,500원', ice: 'ade-grapefruit.png' },
+        { name: '오미자 에이드', price: '4,500원', ice: 'ade-omija.png' },
+        { name: '레몬 에이드', price: '4,500원', ice: 'ade-lemon.png' },
+        { name: '유자 에이드', price: '4,500원', ice: 'ade-yuja.jpg' }
+      ],
+      tea: [
+        { name: '페퍼민트', price: '4,000원', ice: 'peppermint-ice.jpg', hot: 'peppermint-hot.jpg', initial: 'ice' },
+        { name: '캐모마일', price: '4,000원', ice: 'chamomile-ice.jpg', hot: 'chamomile-hot.jpg', initial: 'ice' },
+        { name: '루이보스', price: '4,000원', ice: 'rooibos-ice.jpg', hot: 'rooibos-hot.jpg', initial: 'ice' },
+        { name: '히비스커스', price: '4,000원', ice: 'hibiscus-ice.jpg', hot: 'hibiscus-hot.jpg', initial: 'ice' },
+        { name: '복숭아 아이스티', price: '3,500원', ice: 'peach-iced-tea.png' },
+        { name: '레몬차', price: '4,500원', ice: 'lemon-tea-ice.png', hot: 'lemon-tea-hot.png', initial: 'ice' },
+        { name: '자몽차', price: '4,500원', ice: 'grapefruit-tea-ice.png', hot: 'grapefruit-tea-hot.png', initial: 'ice' },
+        { name: '유자차', price: '4,500원', ice: 'yuja-tea-ice.png', hot: 'yuja-tea-hot.png', initial: 'ice' },
+        { name: '오미자차', price: '4,500원', ice: 'omija-tea-ice.png', hot: 'omija-tea-hot.png', initial: 'ice' },
+        { name: '쌍화차', price: '4,500원', ice: 'ssanghwa-ice.jpg', hot: 'ssanghwa-hot.jpg', initial: 'hot' }
+      ]
+    };
+
+    const menuButtons = [];
+    for (const [category, items] of Object.entries(menuData)) {
+      const container = document.querySelector(`[data-category="${category}"]`);
+      for (const item of items) {
+        const card = document.createElement('article');
+        card.className = 'aac-item';
+        card.dataset.menu = item.name;
+        card.dataset.price = item.price;
+        card.dataset.ice = item.ice;
+        if (item.hot) card.dataset.hot = item.hot;
+        card.dataset.temperature = item.initial ?? 'ice';
+
+        const choose = document.createElement('button');
+        choose.className = 'aac-select';
+        choose.type = 'button';
+        choose.setAttribute('aria-pressed', 'false');
+        const photo = document.createElement('img');
+        photo.className = 'aac-photo';
+        photo.src = `images/menu/${item[card.dataset.temperature]}`;
+        photo.alt = '';
+        photo.loading = 'lazy';
+        const name = document.createElement('span');
+        name.className = 'aac-name';
+        name.textContent = item.name;
+        const price = document.createElement('span');
+        price.className = 'aac-price';
+        price.textContent = item.price;
+        choose.append(photo, name, price);
+        card.append(choose);
+        menuButtons.push(choose);
+
+        if (item.hot) {
+          const temperatures = document.createElement('div');
+          temperatures.className = 'aac-temperatures';
+          temperatures.setAttribute('role', 'group');
+          temperatures.setAttribute('aria-label', `${item.name} 온도 선택`);
+          for (const [key, label] of [['hot', 'HOT'], ['ice', 'ICE']]) {
+            const option = document.createElement('button');
+            option.className = 'aac-temperature';
+            option.type = 'button';
+            option.dataset.temperature = key;
+            option.textContent = label;
+            option.setAttribute('aria-pressed', String(card.dataset.temperature === key));
+            option.addEventListener('click', () => {
+              card.dataset.temperature = key;
+              photo.src = `images/menu/${item[key]}`;
+              temperatures.querySelectorAll('.aac-temperature').forEach(button => {
+                button.setAttribute('aria-pressed', String(button.dataset.temperature === key));
+              });
+              updateSelection();
+            });
+            temperatures.append(option);
+          }
+          card.append(temperatures);
+        } else {
+          const note = document.createElement('span');
+          note.className = 'aac-temperature-note';
+          note.textContent = 'ICE';
+          card.append(note);
+        }
+        container.append(card);
+      }
+    }
+
     const selectionEmpty = document.querySelector('.selection-empty');
     const selectedSummary = document.querySelector('.selected-menu-summary');
     const selectedList = document.querySelector('.selected-menu-list');
@@ -146,7 +222,8 @@
 
       selected.forEach(item => {
         const row = document.createElement('li');
-        const photo = item.querySelector('.aac-photo');
+        const card = item.closest('.aac-item');
+        const photo = card.querySelector('.aac-photo');
         if (photo) {
           row.className = 'has-photo';
           const thumb = photo.cloneNode(true);
@@ -160,31 +237,28 @@
         const details = document.createElement('span');
         details.className = 'selected-menu-details';
         const name = document.createElement('strong');
-        name.textContent = item.dataset.menu;
+        const temperature = ` (${card.dataset.temperature === 'hot' ? 'HOT' : 'ICE'})`;
+        name.textContent = `${card.dataset.menu}${temperature}`;
         details.append(name);
-        const option = item.querySelector('.aac-option');
-        if (option) {
-          const note = document.createElement('span');
-          note.textContent = option.textContent;
-          details.append(note);
-        }
-
-        const price = item.querySelector('.aac-price');
         const cost = document.createElement('span');
         cost.className = 'selected-menu-price';
-        cost.textContent = price?.textContent ?? '';
+        cost.textContent = card.dataset.price;
         row.append(details, cost);
         selectedList.append(row);
       });
 
       selectionStatus.textContent = selected.length
-        ? `선택한 메뉴 ${selected.length}개: ${selected.map(item => item.dataset.menu).join(', ')}. 주문할 때 이 목록을 직원에게 보여주세요.`
+        ? `선택한 메뉴 ${selected.length}개: ${selected.map(item => {
+            const card = item.closest('.aac-item');
+            const temperature = ` ${card.dataset.temperature === 'hot' ? 'HOT' : 'ICE'}`;
+            return `${card.dataset.menu}${temperature}`;
+          }).join(', ')}. 주문할 때 이 목록을 직원에게 보여주세요.`
         : '선택된 메뉴가 없습니다. 메뉴를 선택해 주세요.';
     }
 
     menuButtons.forEach(item => item.addEventListener('click', () => {
       const isSelected = item.getAttribute('aria-pressed') === 'true';
-      item.classList.toggle('is-selected', !isSelected);
+      item.closest('.aac-item').classList.toggle('is-selected', !isSelected);
       item.setAttribute('aria-pressed', String(!isSelected));
       updateSelection();
     }));
